@@ -32,10 +32,11 @@ Askos 개발 진행 상황입니다. 자동으로 갱신됩니다. 코드는 비
 
 - M7 연구자 공식 계산: 연구자가 등록한 공식으로 프로그램 안에서 표류를 계산·시각화·추출한다
 - M8 이동체 모델링: 크기·무게·밀도·풍압면·형상으로 이동체를 만들거나 불러와 궤적을 계산한다
+- M9 수색 시뮬레이션: 익수자 표류·수색 선박 패턴·탐지 판정으로 구성별 발견율과 오차범위를 낸다 (결정 0011)
 
 ## ⏸ 보류 중인 요청 (아직 차례가 아님)
 
 없음
 
 ---
-<sub>마지막 갱신: 2026-12-03 19:40 KST · 자동 생성 문서이니 직접 고치지 마세요 · 계산 방식은 [ROADMAP.md](https://github.com/sojihwanso/askos-status/blob/main/ROADMAP.md) 참고</sub>
+<sub>마지막 갱신: 2026-12-03 20:34 KST · 자동 생성 문서이니 직접 고치지 마세요 · 계산 방식은 [ROADMAP.md](https://github.com/sojihwanso/askos-status/blob/main/ROADMAP.md) 참고</sub>
