@@ -19,7 +19,7 @@ Askos 개발 진행 상황입니다. 자동으로 갱신됩니다. 코드는 비
 
 - #38 첫 사용 연구자 시험 사용과 피드백 반영 `크기:M`
 - #53 [결정] 연구자 실제 출력 형식 확인과 임시 샘플 교체 `크기:S`
-- #171 설치본에 드는 패키지를 빌드 PC의 .venv와 관계없이 같게 `크기:S`
+- #171 설치본에 드는 패키지를 빌드 PC의 .venv와 관계없이 같게 `크기:S` · PR #172 검토 중
 
 ## 1단계 · v1.0 단계별 진행
 
@@ -66,4 +66,4 @@ M9 수색 시뮬레이션 · 진행률은 1단계와 따로 셉니다. 크기는
 없음
 
 ---
-<sub>마지막 갱신: 2026-12-30 16:24 KST · 자동 생성 문서이니 직접 고치지 마세요 · 계산 방식은 [ROADMAP.md](https://github.com/sojihwanso/askos-status/blob/main/ROADMAP.md) 참고</sub>
+<sub>마지막 갱신: 2026-12-30 16:45 KST · 자동 생성 문서이니 직접 고치지 마세요 · 계산 방식은 [ROADMAP.md](https://github.com/sojihwanso/askos-status/blob/main/ROADMAP.md) 참고</sub>
