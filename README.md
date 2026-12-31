@@ -54,6 +54,7 @@ M9 수색 시뮬레이션 · 진행률은 1단계와 따로 셉니다. 크기는
 하위 단계에 없는 작업 (진행률 미포함)
 
 - #175 구역 레이어가 늦게 뜬다: 누르는 즉시 "불러오는 중"으로 보이고, 누른 순서대로 쌓기 `크기:S`
+- #176 수색 워크플로우 안내 (처음 쓰는 사람도 설명서 없이)
 
 ## 확장 (시기 미정 · 진행률 미포함)
 
@@ -69,4 +70,4 @@ M9 수색 시뮬레이션 · 진행률은 1단계와 따로 셉니다. 크기는
 없음
 
 ---
-<sub>마지막 갱신: 2026-12-31 10:47 KST · 자동 생성 문서이니 직접 고치지 마세요 · 계산 방식은 [ROADMAP.md](https://github.com/sojihwanso/askos-status/blob/main/ROADMAP.md) 참고</sub>
+<sub>마지막 갱신: 2026-12-31 10:48 KST · 자동 생성 문서이니 직접 고치지 마세요 · 계산 방식은 [ROADMAP.md](https://github.com/sojihwanso/askos-status/blob/main/ROADMAP.md) 참고</sub>
