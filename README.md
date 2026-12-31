@@ -55,6 +55,7 @@ M9 수색 시뮬레이션 · 진행률은 1단계와 따로 셉니다. 크기는
 
 - #183 시나리오 창의 "시뮬레이션 실행" 단추가 실행할 수 없을 때도 켜져 있다 `크기:S`
 - #186 시계열 내보내기: 위치·거리·기상·탐지 (CSV·MAT) `크기:M`
+- #187 통계와 표류 조건 묶음(RQ3), 시행별·요약 표 내보내기 `크기:L`
 
 ## 확장 (시기 미정 · 진행률 미포함)
 
@@ -70,4 +71,4 @@ M9 수색 시뮬레이션 · 진행률은 1단계와 따로 셉니다. 크기는
 없음
 
 ---
-<sub>마지막 갱신: 2026-12-31 17:15 KST · 자동 생성 문서이니 직접 고치지 마세요 · 계산 방식은 [ROADMAP.md](https://github.com/sojihwanso/askos-status/blob/main/ROADMAP.md) 참고</sub>
+<sub>마지막 갱신: 2026-12-31 17:22 KST · 자동 생성 문서이니 직접 고치지 마세요 · 계산 방식은 [ROADMAP.md](https://github.com/sojihwanso/askos-status/blob/main/ROADMAP.md) 참고</sub>
