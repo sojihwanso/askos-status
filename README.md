@@ -54,6 +54,7 @@ M9 수색 시뮬레이션 · 진행률은 1단계와 따로 셉니다. 크기는
 하위 단계에 없는 작업 (진행률 미포함)
 
 - #196 오른쪽 창: 저절로 닫히지 않게 하고, 최소화와 탭 더하기 `크기:L`
+- #197 자료 목록에서 자료 지우기 (하나씩, 여러 개 한꺼번에) `크기:L`
 
 ## 확장 (시기 미정 · 진행률 미포함)
 
@@ -69,4 +70,4 @@ M9 수색 시뮬레이션 · 진행률은 1단계와 따로 셉니다. 크기는
 없음
 
 ---
-<sub>마지막 갱신: 2027-01-02 01:39 KST · 자동 생성 문서이니 직접 고치지 마세요 · 계산 방식은 [ROADMAP.md](https://github.com/sojihwanso/askos-status/blob/main/ROADMAP.md) 참고</sub>
+<sub>마지막 갱신: 2027-01-02 01:41 KST · 자동 생성 문서이니 직접 고치지 마세요 · 계산 방식은 [ROADMAP.md](https://github.com/sojihwanso/askos-status/blob/main/ROADMAP.md) 참고</sub>
